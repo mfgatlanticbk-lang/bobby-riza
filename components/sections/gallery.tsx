@@ -109,12 +109,13 @@ function GalleryTitle() {
 
 const galleryItems = [
   { image: "/mobile-background/couples (1).jpg", text: " " },
-  { image: "/mobile-background/couples (2).jpg", text: " " },
   { image: "/mobile-background/couples (3).jpg", text: " " },
   { image: "/mobile-background/couples (4).jpg", text: " " },
   { image: "/mobile-background/couples (5).jpg", text: " " },
   { image: "/mobile-background/couples (6).png", text: " " },
-  { image: "/mobile-background/couples (7).png", text: " " },
+  { image: "/gallery-design/boxes (1).png", text: " " },
+  { image: "/gallery-design/boxes (2).png", text: " " },
+  { image: "/gallery-design/boxes (3).png", text: " " },
 
 ]
 

@@ -100,12 +100,12 @@ function EntourageCoupleLabel({ groom, bride }: { groom: string; bride: string }
 function EntourageTitle() {
   return (
     <h2
-      className="relative mx-auto w-full max-w-full text-center"
+      className="relative mx-4 w-auto max-w-full text-center sm:mx-auto sm:w-full"
       style={
         {
-          "--title-size": "clamp(1.55rem, 4.1vw + 0.65rem, 4.5rem)",
-          "--script-size": "clamp(1rem, 4vw, 2rem)",
-          "--script-overlap": "clamp(-0.6rem, -2.5vw, -1.35rem)",
+          "--title-size": "clamp(1.35rem, 3.5vw + 0.55rem, 4.5rem)",
+          "--script-size": "clamp(0.875rem, 3.4vw, 2rem)",
+          "--script-overlap": "clamp(-0.5rem, -2.2vw, -1.35rem)",
         } as React.CSSProperties
       }
     >

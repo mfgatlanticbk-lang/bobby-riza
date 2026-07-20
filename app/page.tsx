@@ -4,6 +4,7 @@ import { Suspense, useState, useCallback, useEffect } from "react"
 import dynamic from "next/dynamic"
 import { Hero as MainHero } from "@/components/sections/hero"
 import { Welcome } from "@/components/sections/welcome"
+import { StoryOfLove } from "@/components/sections/story-of-love"
 import { Countdown } from "@/components/sections/countdown"
 import { WeddingTimeline } from "@/components/sections/wedding-timeline"
 import { Gallery } from "@/components/sections/gallery"
@@ -90,6 +91,7 @@ export default function Home() {
               {appState === AppState.DETAILS && <div className="h-12 sm:h-14 md:h-16" aria-hidden />}
               <MainHero visible={appState === AppState.DETAILS} />
               <Welcome />
+              <StoryOfLove />
                {/* <CoupleVideo />  */}
               <LoveStory />
               <Countdown />

@@ -51,12 +51,12 @@ function OrnamentalDivider() {
 function LoveStoryTitle() {
   return (
     <h1
-      className="relative mx-auto w-full max-w-full text-center"
+      className="relative mx-4 w-auto max-w-full text-center sm:mx-auto sm:w-full"
       style={
         {
-          "--title-size": "clamp(2.15rem, 11vw, 4.5rem)",
-          "--script-size": "clamp(1.2rem, 5vw, 2.5rem)",
-          "--script-overlap": "clamp(-0.75rem, -3.2vw, -1.75rem)",
+          "--title-size": "clamp(1.9rem, 9.5vw, 4.5rem)",
+          "--script-size": "clamp(1.05rem, 4.2vw, 2.5rem)",
+          "--script-overlap": "clamp(-0.65rem, -2.8vw, -1.75rem)",
         } as React.CSSProperties
       }
     >
@@ -238,7 +238,7 @@ export function LoveStory() {
   theme="light"
   layout="image-left"
   isLast={true}
-  imageSrc="/mobile-background/couples (7).png"
+  imageSrc="/gallery-design/boxes (2).png"
   title="With Hearts Full of Gratitude"
   text={
     <>
